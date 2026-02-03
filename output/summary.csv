@@ -1,0 +1,5 @@
+Metric,Value
+INFO_count,2
+ERROR_count,3
+WARNING_count,1
+Busiest Hour,"(10, 4)"
